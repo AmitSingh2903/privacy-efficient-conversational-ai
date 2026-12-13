@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "privacy-efficient-conversational-ai"
+version = "0.2.0"
+description = "Research framework investigating sparse recurrent computation, privacy-preserving embedding augmentation, class imbalance and noise-robust multimodal conversational forecasting."
+authors = [{name = "Amit Singh"}]
+requires-python = ">=3.10"
+dynamic = ["dependencies"]
+
+[project.urls]
+Repository = "https://github.com/AmitSingh2903/privacy-efficient-conversational-ai"
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.packages.find]
+include = ["src*", "scripts*"]

@@ -1,0 +1,4 @@
+model: B7
+budget: 0.35
+profile: pilot
+epochs: 2

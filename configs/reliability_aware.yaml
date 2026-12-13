@@ -1,0 +1,5 @@
+model: B10
+budget: 0.35
+profile: pilot
+epochs: 2
+aux: 0.25

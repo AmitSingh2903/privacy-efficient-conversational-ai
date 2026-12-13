@@ -1,0 +1,8 @@
+# Next work in priority order
+
+1. Resolve the high-impact annotation and feature-timing uncertainties in the label-quality report. Have authorized reviewers assess the 200 cases and additional negative intervals. Validate nominal participant identity and review an alignment sample. Preserve the initial pilot.
+2. Design the next cohort independently. The pilot is already observed. Remove or explicitly reserve its IDs for training when preparing new evaluations. Validate identity components and duplicate hashes again. Set a stopping criterion in recording hours and positive groups. A fixed file limit alone does not guarantee either.
+3. Compare against a compatible VAP mapping, and test causal gain calibration with actual DEMAND or MUSAN recordings. Keep noise source families disjoint and use robust validation as a separate policy. Audit visual feature masking, background noise, speaker channel imbalance and motion sensitivity.
+4. Freeze the primary model family and run the five prespecified seeds on 30–50 hours using untouched groups. Set aside improvised material for transfer. Re-estimate power from group variation before scaling. Consider known-person and external settings only with suitable additional authorized material.
+5. For DP claims beyond conditional embeddings, design a public representation and participant-group mechanism first. Add independent implementation verification, generator-only to real classifier transfer and hardened randomness. Treat fixed/learned generation results as preliminary.
+6. Validate mixed precision and compilation against full-precision scores separately. Profile on an isolated GPU, verify energy with appropriate instruments, archive a release with an author-approved license and archive the estimates.

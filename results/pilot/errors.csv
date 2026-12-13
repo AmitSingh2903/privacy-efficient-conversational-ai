@@ -1,0 +1,33 @@
+snr,case,count,windows
+clean,short listener miss,108,6400
+clean,false shift,174,6400
+clean,overlap alone called shift,4,6400
+clean,confident false alarm,0,6400
+clean,no final updates on rare miss,23,6400
+clean,B0 correct on B10 error,422,6400
+clean,B1 correct on B10 error,1965,6400
+clean,B10 modality=visual correct on B10 error,826,6400
+clean,B10 modality=audio correct on B10 error,2160,6400
+clean,B2 correct on B10 error,2097,6400
+clean,B3 correct on B10 error,1052,6400
+clean,B6 correct on B10 error,2384,6400
+clean,B7 correct on B10 error,2293,6400
+clean,B7 gate=random correct on B10 error,967,6400
+clean,B7 gate=periodic correct on B10 error,1701,6400
+clean,B7 gate=energy correct on B10 error,2180,6400
+0,short listener miss,103,6400
+0,false shift,202,6400
+0,overlap alone called shift,3,6400
+0,confident false alarm,0,6400
+0,no final updates on rare miss,23,6400
+0,B0 correct on B10 error,424,6400
+0,B1 correct on B10 error,1043,6400
+0,B10 modality=visual correct on B10 error,1201,6400
+0,B10 modality=audio correct on B10 error,1579,6400
+0,B2 correct on B10 error,2176,6400
+0,B3 correct on B10 error,1134,6400
+0,B6 correct on B10 error,2728,6400
+0,B7 correct on B10 error,2689,6400
+0,B7 gate=random correct on B10 error,918,6400
+0,B7 gate=periodic correct on B10 error,1835,6400
+0,B7 gate=energy correct on B10 error,1811,6400

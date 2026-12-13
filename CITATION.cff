@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the accompanying research software using the version and repository URL below."
+title: "Privacy-Preserving and Resource-Efficient Conversational AI: A Review of Sparse Sequence Modeling, Imbalanced Data Generation, and Noisy Turn-Taking"
+type: software
+authors:
+  - family-names: "Singh"
+    given-names: "Amit"
+repository-code: "https://github.com/AmitSingh2903/privacy-efficient-conversational-ai"
+url: "https://github.com/AmitSingh2903/privacy-efficient-conversational-ai"
+version: "0.2.0"

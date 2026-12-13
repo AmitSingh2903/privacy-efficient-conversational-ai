@@ -1,0 +1,22 @@
+{
+  "groups": 2,
+  "seeds": [
+    42
+  ],
+  "order": [
+    "RQ2",
+    "RQ3"
+  ],
+  "individual": [
+    [
+      0.1469628393431885,
+      -0.003928926579062054
+    ]
+  ],
+  "mean": [
+    0.1469628393431885,
+    -0.003928926579062054
+  ],
+  "sd": null,
+  "status": "insufficient independent groups"
+}

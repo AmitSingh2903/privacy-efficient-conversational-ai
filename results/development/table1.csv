@@ -1,0 +1,4 @@
+split,conversations,participants,groups,hours,windows,hold,shift,overlap_onset,short_listener
+test,2,4,2,0.11,768,95,13,11,19
+train,8,16,8,0.42277777777777775,2948,307,68,113,85
+val,2,4,2,0.15666666666666668,1104,111,19,60,44

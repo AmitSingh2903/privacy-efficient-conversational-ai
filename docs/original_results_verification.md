@@ -1,0 +1,3 @@
+# Reproduction before architecture changes
+
+The five historical tests passed. Running python src/benchmark.py --output results/reproduction/legacy.csv yielded nine rows and 49.2 MiB peak allocated tensors on GTX 1650. The six dense/sparse predictive rows matched the original CSV to displayed precision. DP accuracy was 98.67 / 98.67 / 96.50 versus historical 98.83 / 98.83 / 96.00 in clean / 10 / 0 order. Noise uses a fresh generator. Latency varied, dense remained faster. The 13/40 selection and epsilon 6.3496 at delta 1e-5 reproduced. The original file is retained. These observations cannot validate performance on future speech.

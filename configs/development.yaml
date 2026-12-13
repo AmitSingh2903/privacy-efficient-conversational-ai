@@ -1,0 +1,5 @@
+model: B10
+profile: development
+epochs: 2
+device: cpu
+snrs: [clean, 0]

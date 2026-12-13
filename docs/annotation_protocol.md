@@ -1,0 +1,5 @@
+# Review protocol
+
+Use the local data/manifests/PROFILE.review.csv with the corresponding manifest. Resolve its interaction ID to the two source channels. Review only in an authorized environment. References are relative seconds. Use four seconds before onset and two after speech end. Compare the VAD trace against audible boundaries. Record whether the candidate meets each rule in task_definition.md, onset error, clipping, crosstalk and uncertain floor separately. Flag a semantic backchannel only with affirmative discourse evidence. Allow unknown and multiple labels.
+
+A fixed seed samples up to 40 training runs from each of four labels and an exclusion stratum. A multi-label candidate is assigned to the last applicable stratum solely for sampling. For a blinded audit hide predicted labels and reason until each reviewer has locked a decision. Two independent reviewers should annotate identical candidates and independently sampled no-onset spans before adjudication. Report support and disagreement by stratum. This enriched sample cannot estimate prevalence without sampling weights. No reviews or agreements are implied by the CSV.

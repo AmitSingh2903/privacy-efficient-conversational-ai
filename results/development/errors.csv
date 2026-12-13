@@ -1,0 +1,95 @@
+snr,case,count,windows
+clean,short listener miss,17,768
+clean,false shift,24,768
+clean,overlap alone called shift,0,768
+clean,confident false alarm,0,768
+clean,no final updates on rare miss,9,768
+clean,B0 correct on B10 error,115,768
+clean,B1 correct on B10 error,742,768
+clean,B10 aux=0.0 correct on B10 error,17,768
+clean,B10 separate=True correct on B10 error,599,768
+clean,B10 missing=audio correct on B10 error,81,768
+clean,"B10 train_snrs=['clean', 20, 10, 5, 0] correct on B10 error",108,768
+clean,B10 missing=visual correct on B10 error,80,768
+clean,B10 modality=audio correct on B10 error,98,768
+clean,B10 modality=visual correct on B10 error,154,768
+clean,B2 correct on B10 error,227,768
+clean,B3 correct on B10 error,137,768
+clean,B4 correct on B10 error,249,768
+clean,B5 correct on B10 error,759,768
+clean,B6 correct on B10 error,749,768
+clean,B7 budget=0.5 correct on B10 error,730,768
+clean,B7 budget=0.1 correct on B10 error,631,768
+clean,B7 augment=weighted correct on B10 error,746,768
+clean,B7 budget=0.75 correct on B10 error,754,768
+clean,B7 gate=energy correct on B10 error,269,768
+clean,B7 gate=random correct on B10 error,85,768
+clean,B7 augment=focal correct on B10 error,750,768
+clean,B7 gate=periodic correct on B10 error,152,768
+clean,B7 augment=oversample correct on B10 error,734,768
+clean,B7 budget=1.0 correct on B10 error,160,768
+clean,B7 budget=0.2 correct on B10 error,740,768
+clean,B7 correct on B10 error,735,768
+clean,B8 augment=cvae correct on B10 error,731,768
+clean,B8 augment=cvae augmentation loss,13,768
+clean,B8 augment=cvae variance=fixed correct on B10 error,731,768
+clean,B8 augment=cvae variance=fixed augmentation loss,20,768
+clean,B9 augment=private correct on B10 error,735,768
+clean,B9 augment=private augmentation loss,9,768
+clean,B9 augment=private epsilon=2 correct on B10 error,731,768
+clean,B9 augment=private epsilon=2 augmentation loss,34,768
+clean,B9 augment=private epsilon=16 correct on B10 error,731,768
+clean,B9 augment=private epsilon=16 augmentation loss,32,768
+clean,B9 augment=private variance=fixed correct on B10 error,735,768
+clean,B9 augment=private variance=fixed augmentation loss,12,768
+clean,B9 augment=private epsilon=8 correct on B10 error,731,768
+clean,B9 augment=private epsilon=8 augmentation loss,26,768
+clean,B9 augment=private epsilon=1 correct on B10 error,730,768
+clean,B9 augment=private epsilon=1 augmentation loss,20,768
+0,short listener miss,19,768
+0,false shift,8,768
+0,overlap alone called shift,0,768
+0,confident false alarm,0,768
+0,no final updates on rare miss,8,768
+0,B0 correct on B10 error,121,768
+0,B1 correct on B10 error,521,768
+0,B10 aux=0.0 correct on B10 error,48,768
+0,B10 separate=True correct on B10 error,164,768
+0,B10 missing=audio correct on B10 error,86,768
+0,"B10 train_snrs=['clean', 20, 10, 5, 0] correct on B10 error",65,768
+0,B10 missing=visual correct on B10 error,14,768
+0,B10 modality=audio correct on B10 error,107,768
+0,B10 modality=visual correct on B10 error,76,768
+0,B2 correct on B10 error,91,768
+0,B3 correct on B10 error,182,768
+0,B4 correct on B10 error,127,768
+0,B5 correct on B10 error,555,768
+0,B6 correct on B10 error,352,768
+0,B7 budget=0.5 correct on B10 error,280,768
+0,B7 budget=0.1 correct on B10 error,265,768
+0,B7 augment=weighted correct on B10 error,527,768
+0,B7 budget=0.75 correct on B10 error,586,768
+0,B7 gate=energy correct on B10 error,85,768
+0,B7 gate=random correct on B10 error,117,768
+0,B7 augment=focal correct on B10 error,374,768
+0,B7 gate=periodic correct on B10 error,225,768
+0,B7 augment=oversample correct on B10 error,278,768
+0,B7 budget=1.0 correct on B10 error,23,768
+0,B7 budget=0.2 correct on B10 error,344,768
+0,B7 correct on B10 error,267,768
+0,B8 augment=cvae correct on B10 error,261,768
+0,B8 augment=cvae augmentation loss,13,768
+0,B8 augment=cvae variance=fixed correct on B10 error,262,768
+0,B8 augment=cvae variance=fixed augmentation loss,13,768
+0,B9 augment=private correct on B10 error,266,768
+0,B9 augment=private augmentation loss,6,768
+0,B9 augment=private epsilon=2 correct on B10 error,261,768
+0,B9 augment=private epsilon=2 augmentation loss,19,768
+0,B9 augment=private epsilon=16 correct on B10 error,261,768
+0,B9 augment=private epsilon=16 augmentation loss,19,768
+0,B9 augment=private variance=fixed correct on B10 error,266,768
+0,B9 augment=private variance=fixed augmentation loss,6,768
+0,B9 augment=private epsilon=8 correct on B10 error,261,768
+0,B9 augment=private epsilon=8 augmentation loss,16,768
+0,B9 augment=private epsilon=1 correct on B10 error,258,768
+0,B9 augment=private epsilon=1 augmentation loss,21,768

@@ -1,0 +1,9 @@
+# Phase 0 audit
+
+The initial tree had README, pytest.ini, requirements, .gitignore, five source modules including the initializer, one test module, a nine-row CSV and local caches. No Git HEAD. Windows build 26300, CPython 3.10.0, torch 2.7.1+cu118, numpy 2.2.6, scikit-learn 1.7.2, pytest 8.4.2, GTX 1650. Original README SHA-256 d4d097c6fb0cd4d860b40d0838aa9a856e435549bb6e9457c2af4e482680d2d7.
+
+**Critical for prospective use.** dataset.py samples labels first, adds class-indexed pulse and recovery templates, and leaves visual channels pristine. There is no literal label column or observed train/test reuse (independent seeds 42/43), but templates shared across splits provide shortcuts. A test event has three paired views. No learned normalization, independent participant identity, validation split, real speech or waveform SNR exists in this experiment.
+
+**Architecture.** Top-k gather precedes nn.GRU and the pre-hook confirms 13 inputs. No dense candidate states are masked. Ranking, centered smoothing, mean deviations and reverse processing use the entire window. This is valid for retrospective classification only. Dense receives raw features while sparse also gets smoothing and fusion. These differences confound a sparsity attribution. No hyperparameter or multiple-seed inference is supported.
+
+**Privacy and performance.** Full-batch replacement sensitivity and Gaussian composition are internally consistent for fixed embeddings. Training the encoder and head on original records defeats an end-to-end interpretation. Original counts are public by construction. Max allocated tensor bytes exclude context and reservation. The original timer measures synchronized batched throughput including update accounting, with no batch-one or energy measurement. No inference speedup was established.
